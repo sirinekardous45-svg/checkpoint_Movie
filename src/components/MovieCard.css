@@ -1,0 +1,21 @@
+.movie-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.movie-card h3 {
+    margin: 10px 0 5px;
+}
+
+.movie-card p {
+    margin: 5px 0;
+}
